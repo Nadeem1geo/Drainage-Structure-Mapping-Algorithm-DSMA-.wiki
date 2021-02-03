@@ -26,11 +26,18 @@ https://www.mdpi.com/2072-4292/13/3/463
 https://www.mdpi.com/2072-4292/13/3/463
 # e. Software specific settings (ArcGIS Desktop 10.8.1)
 DSMA implemented in ArcGIS Desktop 10.8.1 version in four-modules and each module follows the same order to execute in ArcGIS. We have documented the processing of each stage along with tool help. For each module, users have instructed with the processing steps in side-window help. The processing steps include: Require input data, and process it accomplishes.
- Here is the list of settings that are software-related in order to run the DSMA successfully.
- * In Arcmap main manu, go to geoprocessing and open Geoprocessing options. There are certain settings that need to be enabled.
+
+**Here is the list of settings that are software-related in order to run the DSMA successfully.**
+ * In Arcmap main menu, go to geoprocessing and open Geoprocessing options. There are certain settings that need to be enabled.
 *  General: Enable Overwrite the output of geoprocessing options. This is important because maybe certain codes do not permit the overwriting of the existing data or tables previously processed using DSMA. Therefore, DSMA should be allowed to overwrite if older files are existing or not required. Otherwise, a new path can be set up on a hard disk if previous data is required. 
 *  Background processing: Should be Enable
 *  Stay up if Error occurs: Should be Enable
 *  Add results of geoprocessing operations to the display: Should be Enable
 *  Results are temporary by default: Not Enable (Warning: If this feature of geoprocessing is enabled or checked, all the data will be deleted once processing is accomplished)
 
+
+**Note: The DSMA is provided with all associated databases and folders required. Users are not required to create a new folder, database, or shapefile. However, there are certain folders that need to be populated with input data**. 
+1. Folders
+* ALSpointclouds (Populate with ALS point clouds tiles need to be processed)
+* InputShapefiles: Must contain, Road centerlines, ISA for pre-processing in polygon format, Polygon defining the size of the "area of interest" that needs to be processed. Apart from the above listed two folders, Users are advised not to disturb, delete or change any folder, path, etc.
+ 
