@@ -24,7 +24,7 @@ https://www.mdpi.com/2072-4292/13/3/463
  To overcome the issues of duplicated records, the Candidate DS refinement module is implemented. This module removed most of the duplicated records resulting in final output i.e., mapped DS by DSMA.
  NOTE: This should be remembered that after refining the duplicated records, a large number of duplicates are fixed however, for fewer locations, yet some duplicated records remained. For details, users are required to consult the associated publication.
 https://www.mdpi.com/2072-4292/13/3/463
-#e. Software specific settings (ArcGIS Desktop 10.8.1)
+# e. Software specific settings (ArcGIS Desktop 10.8.1)
 DSMA implemented in ArcGIS Desktop 10.8.1 version in four-modules and each module follows the same order to execute in ArcGIS. We have documented the processing of each stage along with tool help. For each module, users have instructed with the processing steps in side-window help. The processing steps include: Require input data, and process it accomplishes.
  Here is the list of settings that are software-related in order to run the DSMA successfully.
  * In Arcmap main manu, go to geoprocessing and open Geoprocessing options. There are certain settings that need to be enabled.
